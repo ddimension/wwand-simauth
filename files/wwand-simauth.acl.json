@@ -1,0 +1,10 @@
+{
+	"wwand-simauth": {
+		"description": "wwand-simauth: the SIM's identity and AKA for a remote IMS UE, nothing else of wwand",
+		"read": {
+			"ubus": {
+				"wwand.simauth": [ "list", "identity", "aka", ":subscribe" ]
+			}
+		}
+	}
+}
